@@ -100,7 +100,6 @@ Pneumonia-Classification/
 ├── EDA.ipynb                  # Exploratory analysis and normalization
 ├── classification.ipynb       # CNN training, optimization and evaluation
 ├── pneumoniamnist_64.npz       # Dataset with predefined splits
-├── AIBD Final Report.pdf       # Accompanying project report
 └── README.md
 ```
 
